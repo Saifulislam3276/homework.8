@@ -1,0 +1,43 @@
+@media (max-width: 768px){
+   nav{
+    padding: 10px;
+   }
+
+    nav .menu{
+        display: none;
+    }
+
+   nav .btns{
+    display: none;
+   }
+
+   nav .mobile-menu{
+    display: block;
+    font-size:35px ;
+    cursor:pointer ;
+   }
+
+   
+  #hero .content{
+    width:100% ;
+  }
+
+  #hero .hero-image{
+    width: 100%;
+  }
+
+  #hero .content h2{
+    font-size: 44px;
+  }
+ #hero{
+    padding:20px ;
+ }
+
+  #hero .hero-image{
+    text-align: center;
+  }
+
+  #hero .dots{
+   display: none;
+  }
+}
